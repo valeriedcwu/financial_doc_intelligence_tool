@@ -1,0 +1,60 @@
+{
+   "revenue_growth":{
+      "4Q25":{
+         "net_revenue_ntb":1046.09,
+         "qoq_pct":5.7,
+         "yoy_pct":20.5
+      },
+      "2025":{
+         "net_revenue_ntb":3809.05,
+         "yoy_pct":31.6,
+         "net_revenue_usdb":122.42,
+         "us_yoy_pct":35.9
+      },
+      "notes":"4Q25 revenue growth was driven by strong demand for leading-edge process technologies (3nm contributed 28% of wafer revenue, 5nm 35%, 7nm 14%; advanced nodes 7nm and below = 77%). By platform, HPC (55%) and Smartphone (32%) were primary contributors. Geographic concentration in North America (74% in 4Q25, 75% for 2025) is material. Drivers cited: higher capacity utilization, cost improvement efforts, and favorable FX in the quarter; full-year 2025 growth also reflected increased production at advanced nodes."
+   },
+   "ebitda_margin":{
+      "methodology_note":"EBITDA proxied as Operating Income + Depreciation & Amortization from the reported figures. EBITDA margin = EBITDA / Net Revenue.",
+      "4Q25":{
+         "operating_income_ntb":564.9,
+         "depreciation_amortization_ntb":162.11,
+         "ebitda_ntb":727.01,
+         "ebitda_margin_pct":69.51
+      },
+      "3Q25":{
+         "operating_income_ntb":500.69,
+         "depreciation_amortization_ntb":162.79,
+         "ebitda_ntb":663.48,
+         "ebitda_margin_pct":67.03
+      },
+      "4Q24":{
+         "operating_income_ntb":425.71,
+         "depreciation_amortization_ntb":170.38,
+         "ebitda_ntb":596.09,
+         "ebitda_margin_pct":68.66
+      },
+      "2025":{
+         "operating_income_ntb":1936.09,
+         "depreciation_amortization_ntb":688.1,
+         "ebitda_ntb":2624.19,
+         "ebitda_margin_pct":68.89
+      },
+      "2024":{
+         "operating_income_ntb":1322.05,
+         "depreciation_amortization_ntb":662.8,
+         "ebitda_ntb":1984.85,
+         "ebitda_margin_pct":68.6
+      },
+      "calculation_notes":"******* rounded to two decimals. Depreciation & amortization used from quarterly/annual cash flow and operating tables. This is a proxy for EBITDA; other non-cash items were not separately adjusted."
+   },
+   "key_risks":[
+      "Revenue concentration by geography: large proportion of revenue from North America (≈74–75%), increasing regional concentration risk and exposure to geopolitical/regulatory changes.",
+      "Customer and node concentration: heavy reliance on advanced process technologies (7nm and below ~74–77%) and on HPC and Smartphone platforms, amplifying demand/cycle risk in those end markets.",
+      "Foreign exchange exposure: management cites both favorable and unfavorable FX impacts; FX volatility can materially affect margins and reported results.",
+      "Margin dilution from overseas fabs and cost structure risks as production footprint expands internationally.",
+      "High capital intensity: very large capex (US$40.9bn in 2025) increases execution and investment risk and could pressure free cash flow if demand weakens.",
+      "Operational / supply-chain risks: large increases in cash & marketable securities and working capital movements, plus dependency on high utilization to drive margins.",
+      "Tax and regulatory exposure: effective tax rate variability and global tax/regulatory developments could impact net income."
+   ],
+   "management_tone":"positive"
+}
